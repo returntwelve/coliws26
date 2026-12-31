@@ -1,0 +1,43 @@
+# README
+## Author
+Brady Rice
+
+## Directory Structure
+__main__ . py -- main file for complete interactive parser, user interface for extra credit
+__output__ . py -- simple file to produce required outputs for assignment - where you go to manually test
+README . txt
+cky_parser . py -- implementation file for Class CKYParser
+interface_funcs . py -- functions for user interface (extra)
+parsing_results . txt -- out
+brady_test_sentences . txt -- my list of 6 test sentences, 1 simple grammatical, 1 garden path
+                              2 syntactic errors, 1 semantic, 1 without a verb (NP).
+
+## Versions
+Python : 3.13.17
+Datasets : from NLTK, cannot find versions on repo
+NLTK : 3.10.4
+
+## Runtime
+Should run recognizers and parses for the whole ATIS corpus in under 10 seconds on most machines.
+Complexity is O(n^3).
+
+## External Material
+In my user interface, I learned how to use ast_literal from python collections:
+    https://stackoverflow.com/questions/10113270/python-string-list-to-list-ast-listeral-eval
+
+In general I used NLTK documentation, Python documentation, W3 schools for basic things I had forgotten or
+specific methods or error values such as .setdefault().
+
+## Additional Features
+I created a user interface where the ATIS grammar and test sentences are included, but a user can
+upload their own CFG and test sentences and it will automatically convert to CNF, tokenize and represent
+the test sentences in the same data structure as ATIS'. The user can browse a menu and select which operation
+(recognize, parse, and print) and how many sentences of their selected test corpus they want to do for each.
+The file ""
+
+Dependencies:
+from NLTK import CFG, Tree
+from nltk.tokenize import word_tokenize
+from ast import literal_eval
+
+All these imports are from the versions given in the Versions section above

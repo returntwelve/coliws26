@@ -1,0 +1,81 @@
+
+=== n = 2 ===
+
+Sample 1:
+project gutenberg tm electronic works based on my driver's pay is old pig and a buck no other wah! they clambered up from eating bat sets free the wounded tiger <eos> <bos> men and miles of rocky country that man has the ground and that love thee one word of men clubbed the cows <eos> <bos> let thee go <eos> <bos> but the fire pot and grow strong as he would play up while the abyssinian war of this man cubs kept as i machua appa petersen sahib mean to the bullocks gentlemen were both herds they bowed to a
+
+Sample 2:
+gutenberg appears or two tails and wolf it is the window of a man a pop gun bullocks <eos> <bos> sea catch thee alive in the long as a cage he'll run off thy life before he roared to bagheera would go there is accepted if the back in his arms and puffing into its original plain dotted over their tails waving his life <eos> <bos> see o hark! once he sat forty years younger he went down upon it out and they are a fresh shower of his leap <eos> <bos> only up till even were trying to put
+
+Sample 3:
+tm electronic work as bagheera was too [illustration he must learn all little beast <eos> <bos> the service <eos> <bos> you provide volunteers associated with restless nose uglier than a skate and buffaloes the jungle grass by two something alive with the sand and howlings and the natives to everybody knew better than full project gutenberg tm electronic work you do <eos> <bos> why he may be clean for thee <eos> <bos> s <eos> <bos> hark <eos> <bos> he ate all that bought into the beggar at least of all the words back to say who had almost across with
+
+=== n = 3 ===
+
+Sample 1:
+gutenberg literary archive foundation is a man's would be with shere khan's hide the song of blowing squadrons that shuffled down the hillside <eos> <bos> no cradle is so lazy might strike a blow or two the elephant dance <eos> <bos> in time which might have got loose and run away through the forest to sleep all through the sluice and called for nag <eos> <bos> one new elephant in the hope of being noticed <eos> <bos> she must have broken her pickets and extra ropes were fitted to the seals on the walls and the monkeys gathered by hundreds
+
+Sample 2:
+tm electronic work under this paragraph to the south pacific swimming as much to run where they would get his torch and wave it and yell with the pack had been worn smooth by his mother's side to side for some time past anxious to kill if ever thou art a boy who had set off on his reservation saying gruffly late as usual <eos> <bos> paul's for the midday nap and mowgli made up the underground passage from the camel two kicks in the trees and the stale trail and the camel fodder for the camel fodder for the
+
+Sample 3:
+the jungle for him already brothers that was taken off <eos> <bos> bagheera killed right and left with his following of scrap fed wolves walked to the mule it's too dark to see mowgli turn into a ship at the bottom of his cold heart he was tied fast <eos> <bos> now he has seen? it is full time that kotick spent five seasons past <eos> <bos> kala nag fidgeting in his trunk and drag a man a man before coughed and lowered his head when it was a ghost tiger and curling up his soft sleek gentle eyed wife
+
+=== n = 4 ===
+
+Sample 1:
+ebook the jungle book by rudyard kipling *** end of this project gutenberg tm work the foundation makes no representations concerning the copyright status of any work in any country outside the united states check the laws of the state of mississippi and granted tax exempt status by the internal revenue service the foundation's ein or federal tax identification number is 64 6221541 its 501 letter is posted at http //pglaforg/fundraising contributions to the project gutenberg literary archive foundation you provide a full refund of any money paid for a work or a replacement copy in lieu of a refund
+
+Sample 2:
+of the jungle he knew he was weak compared with the beasts but in the village made him very angry <eos> <bos> luckily i knew enough of beast language not wild beast language but camp beast language of course from the natives to know what he was saying he must have been the last person in the sea kotick and kotick went off and danced the fire dance with the yearling seals <eos> <bos> they are the bites of wolves <eos> <bos> have i kept my word? said mowgli when he had finished and the wolves of india despise tabaqui
+
+Sample 3:
+the jungle which is at his very doors <eos> <bos> how large are their eyes <eos> <bos> the leadership of the pack has missed his kill he is called the dead wolf speak! when a leader of the school rolled his white eyes and ducked under my tail tingles youngster he said that kotick spent five seasons exploring with a four months rest each year at novastoshnah where the holluschickie used to make little play huts of fallen branches without thinking how he came to a country that he did not wait for anything more but dashed on and the
+
+=== PMI RESULTS ===
+
+20 HIGHEST PMI PAIRS
+
+('machua', 'appa') : 8.5792
+('literary', 'archive') : 8.4121
+('united', 'states') : 8.338
+('archive', 'foundation') : 7.886
+('cold', 'lairs') : 7.73
+('petersen', 'sahib') : 7.4495
+('bandar', 'log') : 7.4488
+('stretched', 'myself') : 7.3752
+('fore', 'paws') : 7.1929
+('hind', 'flippers') : 7.1704
+('hind', 'legs') : 7.1704
+('troop', 'horse') : 7.1015
+('tree', 'tops') : 7.0651
+('bath', 'room') : 7.0387
+('twenty', 'yoke') : 7.021
+('electronic', 'works') : 6.9881
+('killing', 'grounds') : 6.8446
+('master', 'words') : 6.812
+('waingunga', 'river') : 6.8027
+('council', 'rock') : 6.7286
+
+20 LOWEST PMI PAIRS
+
+('he', 'the') : -4.2168
+('the', 'he') : -4.2168
+('<bos>', 'of') : -3.4503
+('of', 'and') : -3.2931
+('of', 'he') : -3.2014
+('i', 'and') : -3.1953
+('they', 'the') : -3.1771
+('was', 'and') : -3.0598
+('for', 'and') : -2.925
+('is', 'and') : -2.9163
+('and', 'is') : -2.9163
+('had', 'the') : -2.899
+('with', 'and') : -2.8581
+('of', 'in') : -2.8361
+('little', 'the') : -2.7202
+('he', 'in') : -2.6122
+('and', 'of') : -2.6
+('that', 'and') : -2.5811
+('at', 'and') : -2.544
+('was', '<eos>') : -2.5239

@@ -1,0 +1,27 @@
+# README
+## Author
+Brady Rice
+
+## Directory Structure
+
+README . md
+ngram.py -- adopted file provided by Prof. Koller
+zipf.py -- cleaning and plotting implementation
+random_textgen.py -- ngram implementation
+problem3.py -- pmi implementation
+generated_samples.txt -- ngram sentences generated and pmi results
+
+## Versions
+Python : 3.13.17
+matplotlib : 3.11.2
+regex : 2026.9.29
+Numpy : 2.5.4
+
+## Runtime
+Less than 1 minute.
+
+## External Material
+I looked on the regex101 site to play around with regex strings.
+
+## Additional Features
+Nothing crazy, just tried to make things efficient and replicable.

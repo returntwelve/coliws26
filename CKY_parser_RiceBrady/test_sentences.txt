@@ -1,0 +1,7 @@
+[
+"The woman jumped into the pool.",
+"The horse raced past the barn fell.",
+"The the house in bed.",
+"Fire on the mountain.",
+"The early bird birds the worm.",
+"Works a rides it."]
